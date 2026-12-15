@@ -53,19 +53,13 @@ bundled CPU example.
 hf download GeneralRoboticsLab/CookLab_dataset --repo-type dataset --local-dir ../CookLab_dataset
 ```
 
-The download (43.82 GB) contains 290 recordings and 578 sensor views.
-The feature builder reads the ZIPs directly from `../CookLab_dataset/sequences/`.
-Each recording ZIP contains processed RGB
-pan crops, audio, sensor readings, timestamps and available annotations.
-The 160×120 float32 thermal images follow the nominal 1 Hz RGB sampling grid.
-Missing observations are marked in `thermal/frames.csv`. Use the original
-flip pairs for the paper's flip tasks. See the [dataset guide](docs/data.md)
-for the eligible recordings, labels and timing conventions.
+The CookLab dataset (43.82 GB) contains **290 recordings and 578 sensor views**.
+The feature builder reads ZIPs directly from `../CookLab_dataset/sequences/`
+without extraction. See the [dataset guide](docs/data.md) for data formats,
+annotations and timing conventions.
 
-The repository includes a [small example](data/example/), [fixed recording
-splits](data/splits/) and [official test targets](data/ground_truth/) for local
-scoring. Fit models on the training split, select settings on validation and
-reserve test targets for final evaluation.
+The repository includes a [small example](data/example/), [official splits](data/splits/)
+and [test targets](data/ground_truth/) for local evaluation.
 
 ## Setup
 

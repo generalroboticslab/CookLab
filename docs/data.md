@@ -1,9 +1,8 @@
 # Data
 
-The core checkout includes a small real-feature example, final recording assignments,
-and official test targets for the three primary tasks. Processed observation sequences and formation metadata will
-be released separately on Hugging Face. The [README](../README.md#dataset) will link to the
-dataset when it is available.
+The repository includes a small example with precomputed features, official recording
+splits and test targets for the three primary tasks. Follow the [download instructions](../README.md#dataset)
+to get the processed observation sequences and formation metadata from Hugging Face.
 
 ## Official recording splits
 
@@ -16,7 +15,9 @@ contain `run_id`, `food` and `split`; assignments come from the final expanded p
 | Visible state | 198 | 41 | 49 | [visible.csv](../data/splits/visible.csv) |
 | Hidden state | 88 | 18 | 23 | [hidden.csv](../data/splits/hidden.csv) |
 
-The feature reader checks these assignments and rejects moved or overlapping recordings.
+Train models on the training split, select settings on the validation split and
+reserve test targets for final evaluation. The feature reader checks these
+assignments and rejects moved or overlapping recordings.
 Normalization uses the original training-set statistics. Validation and test data do not
 fit normalization or select feature scales.
 
@@ -171,8 +172,9 @@ supervision rather than inherited food-only metadata.
 
 ### Thermal observations
 
-Join each view's `rgb/frames.csv` and `thermal/frames.csv` by `index`. The nominal
-RGB time is a sampling target in seconds from `sequence.json`'s `bag_origin_ns`.
+Thermal observations follow the nominal 1 Hz RGB sampling grid. Join each view's
+`rgb/frames.csv` and `thermal/frames.csv` by `index`. The nominal RGB time is a
+sampling target in seconds from `sequence.json`'s `bag_origin_ns`.
 It does not specify the camera exposure time. Each target uses the last thermal
 message logged at or before that time, within 0.5 seconds. This release cutoff
 limits stale observations. It does not measure hardware synchronization accuracy.
