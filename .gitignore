@@ -1,0 +1,46 @@
+# Local environments and editor settings
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+*-CN.md
+
+# Downloaded data, model assets and generated outputs
+/data/observations/
+/data/dataset/
+/data/encoders/
+/data/task_backbones/
+/data/derived/
+/outputs/
+/checkpoints/
+/artifacts/
+/archive/
+/CookLab_dataset/
+/CookLab_CVPR_2027_arxiv.pdf
+/figures/*.pdf
+/CookLab_Project_Package
+/data/task_inputs/
+interpretation_summary.md
+*.mcap
+*.bag
+*.pt
+*.pth
+*.safetensors
+*.log
+
+# Task inputs and results are regenerated beside the task source.
+/tasks/**/*
+!/tasks/**/
+!/tasks/**/*.py
+!/tasks/README.md
+.agents
+.aws
+.codex
+
+.gitignore

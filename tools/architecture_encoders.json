@@ -1,0 +1,69 @@
+{
+  "clip_ast": {
+    "provenance": {
+      "ast_revision": "f826b80d28226b62986cc218e5cec390b1096902",
+      "files": [
+        {
+          "name": "clip.pt",
+          "url": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt",
+          "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+          "bytes": 353976522
+        },
+        {
+          "name": "ast/config.json",
+          "url": "https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593/resolve/f826b80d28226b62986cc218e5cec390b1096902/config.json",
+          "sha256": "a93d525511d77e8ecc933d09674b85099815bbbb417c228a4edd655e252fb9ff",
+          "bytes": 26763
+        },
+        {
+          "name": "ast/preprocessor_config.json",
+          "url": "https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593/resolve/f826b80d28226b62986cc218e5cec390b1096902/preprocessor_config.json",
+          "sha256": "8d04ba5a9c6fca5d39d0de2b1fd05ecf79deb589fbba279728bbebac39934231",
+          "bytes": 297
+        },
+        {
+          "name": "ast/model.safetensors",
+          "url": "https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593/resolve/f826b80d28226b62986cc218e5cec390b1096902/model.safetensors",
+          "sha256": "ae0c1e2ad4e1381d851fa9bf298ba13ebc9c5a914cdee2dbe427a6583869924d",
+          "bytes": 346404948
+        }
+      ],
+      "clip_source": {
+        "clip/__init__.py": "f6ddc7cbe2e119c937398de04e4d064976cc0110c5618bc7312fa595967ae3b4",
+        "clip/simple_tokenizer.py": "acf0cda10cad73193af7a0d7184364cca3139b7de464f163fd4953bf2648c608",
+        "clip/clip.py": "3891eee0ad659a781ec3fd0240f9d69b7f3845837f671ff6670accf0d4bad0a2",
+        "clip/model.py": "dc4981bbd17867430890cfe711bb813466232f3b19c5753e26de0b7b047b0926"
+      }
+    },
+    "files": {
+      "clip_ast/CLIP/clip/__init__.py": "f6ddc7cbe2e119c937398de04e4d064976cc0110c5618bc7312fa595967ae3b4",
+      "clip_ast/CLIP/clip/bpe_simple_vocab_16e6.txt.gz": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a",
+      "clip_ast/CLIP/clip/clip.py": "3891eee0ad659a781ec3fd0240f9d69b7f3845837f671ff6670accf0d4bad0a2",
+      "clip_ast/CLIP/clip/model.py": "dc4981bbd17867430890cfe711bb813466232f3b19c5753e26de0b7b047b0926",
+      "clip_ast/CLIP/clip/simple_tokenizer.py": "acf0cda10cad73193af7a0d7184364cca3139b7de464f163fd4953bf2648c608",
+      "clip_ast/ast/config.json": "a93d525511d77e8ecc933d09674b85099815bbbb417c228a4edd655e252fb9ff",
+      "clip_ast/ast/model.safetensors": "ae0c1e2ad4e1381d851fa9bf298ba13ebc9c5a914cdee2dbe427a6583869924d",
+      "clip_ast/ast/preprocessor_config.json": "8d04ba5a9c6fca5d39d0de2b1fd05ecf79deb589fbba279728bbebac39934231",
+      "clip_ast/clip.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+    },
+    "source": {
+      "repository": "https://github.com/openai/CLIP",
+      "revision": "4f08211f1e41f7a877b2164d9d2bac685fb2385b"
+    }
+  },
+  "dinov3": {
+    "provenance": {
+      "model": "facebook/dinov3-vits16-pretrain-lvd1689m",
+      "revision": "114c1379950215c8b35dfcd4e90a5c251dde0d32",
+      "weights_sha256": "4610ad75edef83e75afdebf162d148dc628045ea6cbb83d67d4708c709c4f91d",
+      "config_sha256": "9481247be9f95a134a5599402b4bfc838eecdf9a7fffbf4debd1c70ec213898b",
+      "processor_sha256": "960c41d1f3a7778b936365769a2d90550b318a6c0a53a0296957adacfe5e0dd7",
+      "official_access_verified": true
+    },
+    "files": {
+      "dinov3/hf/config.json": "9481247be9f95a134a5599402b4bfc838eecdf9a7fffbf4debd1c70ec213898b",
+      "dinov3/hf/model.safetensors": "4610ad75edef83e75afdebf162d148dc628045ea6cbb83d67d4708c709c4f91d",
+      "dinov3/hf/preprocessor_config.json": "960c41d1f3a7778b936365769a2d90550b318a6c0a53a0296957adacfe5e0dd7"
+    }
+  }
+}
