@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://generalroboticslab.com/CookLab"><img src="figures/project-page-badge.png" width="83" height="20" alt="Project Page"></a>
-  <img src="figures/video-badge.png" width="113" height="20" alt="Video coming soon">
+  <a href="https://www.youtube.com/watch?v=Ajym1XUO21c"><img src="https://img.shields.io/badge/YouTube-Video-FF0000" height="20" alt="Watch the CookLab video on YouTube"></a>
   <a href="https://huggingface.co/datasets/GeneralRoboticsLab/CookLab_dataset"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-ffcc4d" height="20" alt="CookLab Dataset on Hugging Face"></a>
   <a href="https://arxiv.org/abs/2612.12352"><img src="https://img.shields.io/badge/arXiv-2612.12352-b31b1b.svg" height="20" alt="arXiv:2612.12352"></a>
 </p>
